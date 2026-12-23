@@ -1,5 +1,13 @@
 [
   {
+    "title": "DonoDFrota",
+    "img": "../../assets/images/projects/donodfrota.png",
+    "caption": "Fleet management system for cars rented to rideshare (Uber & 99) drivers in Brazil.",
+    "description": "Web platform and API for managing rental contracts, deposits, expenses, mileage-based maintenance alerts, and a per-vehicle net profit calculator. Built with Next.js, Elixir, Phoenix, and PostgreSQL.",
+    "link": "https://donodfrota.samyr.dev/",
+    "tags": ["nextjs", "react", "elixir", "phoenix", "postgres", "fullstack"]
+  },
+  {
     "title": "Charity Finder App",
     "img": "../../assets/images/projects/charity-finder.jpeg",
     "caption": "Application that connects people to charitable projects around the world.",

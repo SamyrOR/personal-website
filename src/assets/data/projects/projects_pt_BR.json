@@ -1,5 +1,13 @@
 [
   {
+    "title": "DonoDFrota",
+    "img": "../../assets/images/projects/donodfrota.png",
+    "caption": "Sistema de gestão de frota para carros alugados a motoristas de Uber e 99.",
+    "description": "Plataforma web e API para controle de contratos, caução, despesas, alertas de manutenção por KM e calculadora de lucro líquido por placa. Desenvolvida com Next.js, Elixir, Phoenix e PostgreSQL.",
+    "link": "https://donodfrota.samyr.dev/",
+    "tags": ["nextjs", "react", "elixir", "phoenix", "postgres", "fullstack"]
+  },
+  {
     "title": "Charity Finder App",
     "img": "../../assets/images/projects/charity-finder.jpeg",
     "caption": "Aplicação que conecta pessoas a projetos beneficentes ao redor do mundo.",
